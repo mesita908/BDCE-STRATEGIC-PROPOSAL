@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="am" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BDCE - የሀገር በቀል ቡና እና ዲጂታል ገበያ</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Ethiopic:wght@300;400;600;700&family=Plus+Jakarta+Sans:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'coffee-dark': '#0F0C08',
+                        'coffee-card': '#181410',
+                        'habesha-gold': '#D4AF37',
+                        'habesha-red': '#8B0000',
+                        'habesha-green': '#1B4D3E',
+                        'terracotta': '#C86446'
+                    },
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'Noto Sans Ethiopic', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .tibeb-border {
+            background: linear-gradient(90deg, #D4AF37 0%, #1B4D3E 50%, #D4AF37 100%);
+            height: 3px;
+        }
+        .hero-bg {
+            background: linear-gradient(to bottom, rgba(15, 12, 8, 0.85), rgba(15, 12, 8, 0.98)), 
+                        url('https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=1920') center/cover;
+        }
+    </style>
+</head>
+<body class="bg-coffee-dark text-gray-200 font-sans antialiased selection:bg-habesha-gold selection:text-black">
+
+    <!-- Tibeb Top Banner Divider -->
+    <div class="tibeb-border"></div>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-coffee-dark/90 backdrop-blur-md border-b border-habesha-gold/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+            <div class="flex items-center space-x-3 space-x-reverse">
+                <div class="w-10 h-10 rounded-full bg-habesha-gold/10 border border-habesha-gold flex items-center justify-center text-habesha-gold">
+                    <i data-lucide="coffee" class="w-5 h-5"></i>
+                </div>
+                <span class="text-2xl font-bold tracking-wider text-white">BDCE<span class="text-habesha-gold">.et</span></span>
+            </div>
+            
+            <div class="hidden md:flex items-center space-x-8 space-x-reverse text-sm font-medium">
+                <a href="#about" class="hover:text-habesha-gold transition-colors" data-i18n="nav-about">ስለ እኛ</a>
+                <a href="#process" class="hover:text-habesha-gold transition-colors" data-i18n="nav-process">የስራ ሂደት (አቦል - በረካ)</a>
+                <a href="#market" class="hover:text-habesha-gold transition-colors" data-i18n="nav-market">የቡና ገበያ</a>
+            </div>
+
+            <div class="flex items-center space-x-4 space-x-reverse">
+                <button id="langToggle" class="px-3 py-1.5 rounded-lg border border-habesha-gold/30 text-xs font-semibold hover:bg-habesha-gold/10 text-habesha-gold transition">
+                    EN
+                </button>
+                <a href="#market" class="px-5 py-2.5 rounded-full bg-gradient-to-r from-habesha-gold to-yellow-600 text-black font-semibold text-sm hover:opacity-90 transition shadow-lg shadow-habesha-gold/20" data-i18n="nav-cta">
+                    ቡና ይዘዙ
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="relative hero-bg py-28 px-4 text-center">
+        <div class="max-w-4xl mx-auto space-y-6">
+            <span class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full border border-habesha-gold/40 bg-habesha-gold/10 text-habesha-gold text-xs font-semibold tracking-wide">
+                <i data-lucide="sparkles" class="w-3.5 h-3.5"></i>
+                <span data-i18n="hero-badge">የኢትዮጵያ ባህል ከዘመናዊ ቴክኖሎጂ ጋር</span>
+            </span>
+            <h1 class="text-4xl md:text-6xl font-extrabold text-white leading-tight" data-i18n="hero-title">
+                የምድር መጀመሪያ ቡና፣ በዘመናዊ የዲጂታል ገበያ
+            </h1>
+            <p class="text-lg md:text-xl text-gray-400 max-w-2xl mx-auto font-light leading-relaxed" data-i18n="hero-desc">
+                ከካፋ ምድር የበቀለውን ጥራት ያለው የኢትዮጵያ ቡና በቀጥታ ከአምራቾች ያግኙ። በብሎክቼይን የተጠበቀ አስተማማኝ የንግድ ስርዓት።
+            </p>
+            <div class="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4">
+                <a href="#market" class="w-full sm:w-auto px-8 py-3.5 rounded-full bg-habesha-gold text-black font-bold hover:bg-yellow-500 transition shadow-lg shadow-habesha-gold/20" data-i18n="hero-btn-primary">
+                    የቡና ዝርዝር ይመልከቱ
+                </a>
+                <a href="#process" class="w-full sm:w-auto px-8 py-3.5 rounded-full border border-gray-700 hover:border-habesha-gold text-white font-medium transition" data-i18n="hero-btn-secondary">
+                    አሰራራችንን ይረዱ
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tibeb Pattern Interlude -->
+    <div class="tibeb-border"></div>
+
+    <!-- Cultural Process (Abol, Tona, Baraka -> Digital Steps) -->
+    <section id="process" class="py-20 bg-coffee-dark">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-2xl mx-auto mb-16 space-y-3">
+                <h2 class="text-3xl font-bold text-white" data-i18n="process-title">የቡናችን ጉዞ፦ ከአቦል እስከ በረካ</h2>
+                <p class="text-gray-400 text-sm" data-i18n="process-sub">የባህል እሴታችንን ጠብቀን በዘመናዊ የዲጂታል ቴክኖሎጂ ያቀረብነው አሰራር</p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Round 1: Abol -->
+                <div class="bg-coffee-card p-8 rounded-2xl border border-gray-800 hover:border-habesha-gold/50 transition group">
+                    <div class="w-12 h-12 rounded-xl bg-habesha-gold/10 border border-habesha-gold/30 text-habesha-gold flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <span class="font-bold text-lg">፩</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2" data-i18n="step1-title">፩. አቦል (Traceability)</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed" data-i18n="step1-desc">
+                        የመጀመሪያውና ዋናው ደረጃ። የቡናው ዝርያ፣ የበቀለበት ቦታ (ይርጋጨፌ፣ ሲዳማ፣ ጅማ) እና የተሰበሰበበት ጥራት በብሎክቼይን የተመዘገበ።
+                    </p>
+                </div>
+
+                <!-- Round 2: Tona -->
+                <div class="bg-coffee-card p-8 rounded-2xl border border-gray-800 hover:border-habesha-gold/50 transition group">
+                    <div class="w-12 h-12 rounded-xl bg-habesha-gold/10 border border-habesha-gold/30 text-habesha-gold flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <span class="font-bold text-lg">፪</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2" data-i18n="step2-title">፪. ቶና (Smart Escrow)</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed" data-i18n="step2-desc">
+                        ሁለተኛው የማረጋጋጫ ደረጃ። ክፍያዎ በአስተማማኝ Smart Escrow ውል ይያዛል፤ ቡናው እጅዎ እስኪደርስ ገንዘብዎ የተጠበቀ ነው።
+                    </p>
+                </div>
+
+                <!-- Round 3: Baraka -->
+                <div class="bg-coffee-card p-8 rounded-2xl border border-gray-800 hover:border-habesha-gold/50 transition group">
+                    <div class="w-12 h-12 rounded-xl bg-habesha-gold/10 border border-habesha-gold/30 text-habesha-gold flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <span class="font-bold text-lg">፫</span>
+                    </div>
+                    <h3 class="text-xl font-bold text-white mb-2" data-i18n="step3-title">፫. በረካ (Direct Settlement)</h3>
+                    <p class="text-gray-400 text-sm leading-relaxed" data-i18n="step3-desc">
+                        የመጨረሻው የስኬትና የምርቃት ደረጃ። ቡናው በሰላም ሲደርስ ክፍያው በቀጥታ ለአምራቹ ገበሬ ገቢ ይሆናል።
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-black border-t border-gray-800 py-8 text-center text-gray-500 text-xs">
+        <p data-i18n="footer-text">© 2026 BDCE. የኢትዮጵያ ባህል እና የዲጂታል ገበያ ውህደት። መብቱ በህግ የተጠበቀ ነው።</p>
+    </footer>
+
+    <!-- Translation Script -->
+    <script>
+        const translations = {
+            am: {
+                "nav-about": "ስለ እኛ",
+                "nav-process": "የስራ ሂደት",
+                "nav-market": "የቡና ገበያ",
+                "nav-cta": "ቡና ይዘዙ",
+                "hero-badge": "የኢትዮጵያ ባህል ከዘመናዊ ቴክኖሎጂ ጋር",
+                "hero-title": "የምድር መጀመሪያ ቡና፣ በዘመናዊ የዲጂታል ገበያ",
+                "hero-desc": "ከካፋ ምድር የበቀለውን ጥራት ያለው የኢትዮጵያ ቡና በቀጥታ ከአምራቾች ያግኙ። በብሎክቼይን የተጠበቀ አስተማማኝ የንግድ ስርዓት።",
+                "hero-btn-primary": "የቡና ዝርዝር ይመልከቱ",
+                "hero-btn-secondary": "አሰራራችንን ይረዱ",
+                "process-title": "የቡናችን ጉዞ፦ ከአቦል እስከ በረካ",
+                "process-sub": "የባህል እሴታችንን ጠብቀን በዘመናዊ የዲጂታል ቴክኖሎጂ ያቀረብነው አሰራር",
+                "step1-title": "፩. አቦል (Traceability)",
+                "step1-desc": "የመጀመሪያውና ዋናው ደረጃ። የቡናው ዝርያ፣ የበቀለበት ቦታ (ይርጋጨፌ፣ ሲዳማ፣ ጅማ) እና ጥራት በብሎክቼይን የተመዘገበ።",
+                "step2-title": "፪. ቶና (Smart Escrow)",
+                "step2-desc": "ሁለተኛው የማረጋጋጫ ደረጃ። ክፍያዎ በአስተማማኝ Smart Escrow ውል ይያዛል፤ ቡናው እጅዎ እስኪደርስ ገንዘብዎ የተጠበቀ ነው።",
+                "step3-title": "፫. በረካ (Direct Settlement)",
+                "step3-desc": "የመጨረሻው የስኬትና የምርቃት ደረጃ። ቡናው በሰላም ሲደርስ ክፍያው በቀጥታ ለአምራቹ ገበሬ ገቢ ይሆናል።",
+                "footer-text": "© 2026 BDCE. የኢትዮጵያ ባህል እና የዲጂታል ገበያ ውህደት። መብቱ በህግ የተጠበቀ ነው።"
+            },
+            en: {
+                "nav-about": "About Us",
+                "nav-process": "Our Process",
+                "nav-market": "Marketplace",
+                "nav-cta": "Order Coffee",
+                "hero-badge": "Ethiopian Heritage Meets Web3",
+                "hero-title": "The Origin of Coffee, Powered by Digital Trade",
+                "hero-desc": "Source authentic, high-grade Ethiopian specialty coffee directly from farmers with transparent blockchain smart contracts.",
+                "hero-btn-primary": "Explore Market",
+                "hero-btn-secondary": "How It Works",
+                "process-title": "Our Journey: From Abol to Baraka",
+                "process-sub": "Preserving cultural heritage through modern transparent technology",
+                "step1-title": "1. Abol (Traceability)",
+                "step1-desc": "The first essential round. Origin, altitude, and quality verified on-chain from Yirgacheffe, Sidama, and Jimma.",
+                "step2-title": "2. Tona (Smart Escrow)",
+                "step2-desc": "The second phase of assurance. Your funds are secured in a Smart Escrow until delivery is confirmed.",
+                "step3-title": "3. Baraka (Direct Settlement)",
+                "step3-desc": "The final round of blessing. Funds are instantly settled to local farmers upon successful delivery.",
+                "footer-text": "© 2026 BDCE. Ethiopian Coffee Heritage Meets Modern Trade. All rights reserved."
+            }
+        };
+
+        let currentLang = 'am';
+        const langToggleBtn = document.getElementById('langToggle');
+
+        langToggleBtn.addEventListener('click', () => {
+            currentLang = currentLang === 'am' ? 'en' : 'am';
+            langToggleBtn.textContent = currentLang === 'am' ? 'EN' : 'አማ';
+            
+            document.querySelectorAll('[data-i18n]').forEach(element => {
+                const key = element.getAttribute('data-i18n');
+                if (translations[currentLang][key]) {
+                    element.textContent = translations[currentLang][key];
+                }
+            });
+        });
+
+        lucide.createIcons();
+    </script>
+</body>
+</html>
